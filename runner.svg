@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200" role="img" aria-label="A tiny pixel runner jumping over cactuses forever">
+  <title>Infinite runner</title>
+  <style>
+    .bg { fill: #0d1117; }
+    .txt { font-family: 'Courier New', monospace; fill: #8b949e; }
+    .accent { fill: #58a6ff; }
+    .ground { stroke: #30363d; stroke-width: 2; }
+    .dash { stroke: #484f58; stroke-width: 2; stroke-dasharray: 20 14; animation: ground 0.1511s linear infinite; }
+    .star { fill: #484f58; }
+    .far { animation: scrollfar 18s linear infinite; }
+    .cactus { fill: #3fb950; }
+    .obstacle { animation: move 4s linear infinite; }
+    .obstacle.second { animation-delay: -2s; }
+    .hero { animation: jump 4s infinite; }
+    .legA { animation: step 0.3s ease-in-out infinite; }
+    .legB { animation: step 0.3s ease-in-out infinite; animation-delay: -0.15s; }
+
+    @keyframes move {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-900px); }
+    }
+    @keyframes scrollfar {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-800px); }
+    }
+    @keyframes ground {
+      from { stroke-dashoffset: 0; }
+      to   { stroke-dashoffset: -34; }
+    }
+    @keyframes step {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-4px); }
+    }
+    @keyframes jump {
+      0%, 27%  { transform: translateY(0);     animation-timing-function: ease-out; }
+      33%      { transform: translateY(-58px); animation-timing-function: ease-in; }
+      39%, 77% { transform: translateY(0);     animation-timing-function: ease-out; }
+      83%      { transform: translateY(-58px); animation-timing-function: ease-in; }
+      89%, 100%{ transform: translateY(0); }
+    }
+  </style>
+
+  <defs>
+    <g id="stars">
+      <circle class="star" cx="40"  cy="30" r="1.5"/>
+      <circle class="star" cx="130" cy="62" r="1"/>
+      <circle class="star" cx="215" cy="24" r="2"/>
+      <circle class="star" cx="310" cy="70" r="1"/>
+      <circle class="star" cx="395" cy="38" r="1.5"/>
+      <circle class="star" cx="480" cy="20" r="1"/>
+      <circle class="star" cx="560" cy="66" r="2"/>
+      <circle class="star" cx="650" cy="34" r="1.5"/>
+      <circle class="star" cx="735" cy="58" r="1"/>
+    </g>
+    <g id="cactus">
+      <rect class="cactus" x="0"  y="116" width="12" height="34" rx="3"/>
+      <rect class="cactus" x="-8" y="126" width="8"  height="5"  rx="2"/>
+      <rect class="cactus" x="-8" y="118" width="5"  height="13" rx="2"/>
+      <rect class="cactus" x="12" y="130" width="8"  height="5"  rx="2"/>
+      <rect class="cactus" x="15" y="122" width="5"  height="13" rx="2"/>
+    </g>
+  </defs>
+
+  <rect class="bg" width="800" height="200" rx="12"/>
+
+  <!-- parallax stars -->
+  <g class="far">
+    <use href="#stars"/>
+    <use href="#stars" x="800"/>
+  </g>
+
+  <!-- title -->
+  <text class="txt" x="24" y="34" font-size="13" letter-spacing="3">NO FINISH LINE. KEEP RUNNING.</text>
+  <text class="txt accent" x="776" y="34" font-size="22" text-anchor="end">&#8734;</text>
+
+  <!-- ground -->
+  <line class="ground" x1="0" y1="152" x2="800" y2="152"/>
+  <line class="dash" x1="0" y1="162" x2="800" y2="162"/>
+
+  <!-- obstacles -->
+  <g transform="translate(850,0)">
+    <g class="obstacle"><use href="#cactus"/></g>
+  </g>
+  <g transform="translate(850,0)">
+    <g class="obstacle second"><use href="#cactus"/></g>
+  </g>
+
+  <!-- the runner -->
+  <g transform="translate(100,0)">
+    <g class="hero">
+      <rect x="0"  y="112" width="28" height="28" rx="5" fill="#58a6ff"/>
+      <rect x="16" y="120" width="6"  height="6"  rx="1" fill="#0d1117"/>
+      <rect x="-6" y="124" width="8"  height="4"  rx="2" fill="#388bfd"/>
+      <rect class="legA" x="5"  y="140" width="7" height="12" rx="2" fill="#388bfd"/>
+      <rect class="legB" x="16" y="140" width="7" height="12" rx="2" fill="#388bfd"/>
+    </g>
+  </g>
+</svg>
