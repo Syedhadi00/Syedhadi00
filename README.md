@@ -60,7 +60,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:7C3AED,100:C084FC&height=3" width="85%" />
 <br><br>
 
-<sub>**Thanks for visiting my profile! 💜**</sub>
+
 
 
 
@@ -68,3 +68,8 @@
 
 
  
+<div align="center">
+
+<img src="runner.svg" alt="Infinite runner animation" width="100%"/>
+
+<sub>**Thanks for visiting my profile! 💜**</sub>
