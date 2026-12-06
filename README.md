@@ -33,7 +33,7 @@
 &nbsp;&nbsp;&nbsp;
 [![Instagram](https://img.shields.io/badge/Instagram-A21CAF?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/oxo.hadi)
 &nbsp;&nbsp;&nbsp;
-<a href="mailto: hadisyco00@gmail.com">
+<a href="mailto: syedhadizz89@gmail.com">
   <img src="https://img.shields.io/badge/-Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
