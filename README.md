@@ -17,15 +17,29 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/-NETWORKING-1e1033?style=for-the-badge&logo=cisco&logoColor=d8b4fe" />
-<img src="https://img.shields.io/badge/-LINUX-1e1033?style=for-the-badge&logo=linux&logoColor=d8b4fe" />
-<img src="https://img.shields.io/badge/-HTML-1e1033?style=for-the-badge&logo=html5&logoColor=d8b4fe" />
-<img src="https://img.shields.io/badge/-CSS-1e1033?style=for-the-badge&logo=css&logoColor=d8b4fe" />
-<br/>
-<img src="https://img.shields.io/badge/-JAVASCRIPT-1e1033?style=for-the-badge&logo=javascript&logoColor=d8b4fe" />
-<img src="https://img.shields.io/badge/-C++-1e1033?style=for-the-badge&logo=cplusplus&logoColor=d8b4fe" />
-<img src="https://img.shields.io/badge/-PYTHON-1e1033?style=for-the-badge&logo=python&logoColor=d8b4fe" />
-<img src="https://img.shields.io/badge/-GIT-1e1033?style=for-the-badge&logo=git&logoColor=d8b4fe" />
+<div align="center">
+
+  
+  <img src="https://img.shields.io/badge/NETWORKING-1e0f35?style=for-the-badge&logo=cisco&logoColor=c4a0ff" alt="Networking" />
+  <img src="https://img.shields.io/badge/HTML-1e0f35?style=for-the-badge&logo=html5&logoColor=c4a0ff" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-1e0f35?style=for-the-badge&logo=css3&logoColor=c4a0ff" alt="CSS" />
+  <br />
+
+ 
+  <img src="https://img.shields.io/badge/JAVASCRIPT-1e0f35?style=for-the-badge&logo=javascript&logoColor=c4a0ff" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-1e0f35?style=for-the-badge&logo=cplusplus&logoColor=c4a0ff" alt="C++" />
+  <img src="https://img.shields.io/badge/PYTHON-1e0f35?style=for-the-badge&logo=python&logoColor=c4a0ff" alt="Python" />
+  <img src="https://img.shields.io/badge/GIT-1e0f35?style=for-the-badge&logo=git&logoColor=c4a0ff" alt="Git" />
+  <br />
+
+  
+  <img src="https://img.shields.io/badge/KALI_LINUX-1e0f35?style=for-the-badge&logo=kalilinux&logoColor=c4a0ff" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/BURP_SUITE-1e0f35?style=for-the-badge&logo=burpsuite&logoColor=c4a0ff" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/WIRESHARK-1e0f35?style=for-the-badge&logo=wireshark&logoColor=c4a0ff" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/SQLMAP-1e0f35?style=for-the-badge&logo=gnometerminal&logoColor=c4a0ff" alt="SQLmap" />
+  <img src="https://img.shields.io/badge/BASH-1e0f35?style=for-the-badge&logo=gnubash&logoColor=c4a0ff" alt="Bash" />
+
+</div>
 
 
 <br><br>
