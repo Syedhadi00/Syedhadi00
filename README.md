@@ -57,7 +57,7 @@
 <ul>
   <li>🎓 ICS Student exploring the world of technology.</li>
   <li>🛡️ Learning Web Application Security through PortSwigger Web Security Academy.</li>
-  <li>🔍 Practicing SQL Injection and exploring web security vulnerabilities.</li>
+  <li>🔍 Practicing web security vulnerabilities. And exploring OSINT</li>
   <li>💻 Working on C++ and Python programming projects.</li>
   <li>🐧 Familiar with basic Kali Linux commands and computer networking.</li>
   <li>🚀 Building projects and growing my GitHub portfolio.</li>
