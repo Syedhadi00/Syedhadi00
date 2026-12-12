@@ -86,4 +86,10 @@
 
 <img src="runner.svg" alt="Infinite runner animation" width="100%"/>
 
-<sub>**Thanks for visiting my profile! 💜**</sub>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CBF,50:9D4EDD,100:C77DFF&height=140&section=footer&text=Thanks%20for%20visiting%20my%20profile!%20%F0%9F%92%9C&fontSize=22&fontColor=ffffff&animation=twinkling" width="100%"/>
+
+</div>
+
+
