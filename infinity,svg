@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
-  <path d="M100,50 C100,15 160,15 200,50 C240,85 300,85 300,50 C300,15 240,15 200,50 C160,85 100,85 100,50 Z"
-        fill="none" stroke="#1f2937" stroke-width="6" pathLength="600"/>
-  <path d="M100,50 C100,15 160,15 200,50 C240,85 300,85 300,50 C300,15 240,15 200,50 C160,85 100,85 100,50 Z"
-        fill="none" stroke="#00F7FF" stroke-width="6" stroke-linecap="round"
-        pathLength="600" stroke-dasharray="150 450">
-    <animate attributeName="stroke-dashoffset" from="600" to="0" dur="3s" repeatCount="indefinite"/>
-  </path>
-</svg>
