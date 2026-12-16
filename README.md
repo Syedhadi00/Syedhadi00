@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi👋 I am Abdul Hadi
+# Hi👋, I am Abdul Hadi
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=40&duration=2500&pause=700&color=B57AFF&center=true&vCenter=true&width=700&height=100&lines=Welcome+to+my+GitHub;Syed+Hadi+is+here;Have+a+look+at+my+Projects" alt="Animated welcome messages" />
 
@@ -59,7 +59,7 @@
   <li>🛡️ Learning Web Application Security through PortSwigger Web Security Academy.</li>
   <li>🔍 Practicing web security vulnerabilities. And exploring OSINT</li>
   <li>💻 Working on C++ and Python programming projects.</li>
-  <li>🐧 Familiar with basic Kali Linux commands and computer networking.</li>
+  <li>🐧 Familiar with Kali Linux and computer networking.</li>
   <li>🚀 Building projects and growing my GitHub portfolio.</li>
   <li>🎯 My goal is to become a skilled Cybersecurity Professional.</li>
 </ul>
